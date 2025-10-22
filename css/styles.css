@@ -1,0 +1,47 @@
+/* h1 siempre sera verde*/
+h1 {
+    color: green;
+}
+/* p con cursiva*/
+p {
+    font-style: italic;
+}
+/*párrafo con clase titulo */
+.titulo {
+    color: red;
+    text-align: center;
+    font-size: 24px;
+}
+/*caja amarilla */
+.caja-amarilla {
+    background-color: yellow;
+    border: 2px solid blue;
+    padding: 10px;
+    margin: 15px;
+}
+/*elemento único */
+#parrafo-unico {
+    color: blue;
+    font-weight: bold;
+    border: 3px solid red;
+}
+/*botón independiente */
+.boton-personalizado {
+    background-color: green;
+    color: white;
+    border-radius: 5px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+/*clases combinadas */
+.contenedor-base {
+    border: 2px solid black;
+    background-color: gray;
+}
+.esquinas-redondeadas {
+    border-radius: 15px;
+}
+.con-sombra {
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+}
